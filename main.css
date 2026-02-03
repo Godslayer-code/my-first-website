@@ -1,0 +1,56 @@
+body{
+    margin-left: 3rem;
+    color: black;
+}
+
+h1{
+    margin: 2rem;
+    margin-left: 0rem;
+    color: rgb(10, 47, 150);
+}
+
+h2{
+    color: rgb(12, 27, 93);
+}
+
+p {
+    text-align: block;
+    margin-right: 3rem;
+}
+
+.Beethoven {
+    width: 15rem;
+    height: 19rem;
+    float: right;
+    margin-right: 3rem;
+    border: 0.25rem solid rgb(2, 2, 50);
+}
+
+@media (min-width: 1000px){
+    body{
+        margin-left: 15rem;
+    }
+    
+    h1{
+        margin: 2rem;
+        margin-left: 0rem;
+        color: rgb(10, 47, 150);
+    }
+    
+    h2{
+        color: rgb(12, 27, 93);
+    }
+    
+    p {
+        text-align: block;
+        margin-right: 15rem;
+    }
+    
+    .Beethoven {
+        width: 15rem;
+        height: 19rem;
+        float: right;
+        margin-right: 3.5rem;
+        border: 0.25rem solid rgb(2, 2, 50);
+    }
+}
